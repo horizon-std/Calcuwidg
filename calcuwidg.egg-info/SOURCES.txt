@@ -1,0 +1,8 @@
+LICENSE
+README.md
+pyproject.toml
+setup.py
+calcuwidg.egg-info/PKG-INFO
+calcuwidg.egg-info/SOURCES.txt
+calcuwidg.egg-info/dependency_links.txt
+calcuwidg.egg-info/top_level.txt
